@@ -15032,7 +15032,7 @@ var aa = class e extends W {
     if (!_0x37d66d.r) {
       _0x37d66d.r = ma;
     }
-    let _0x7ab286 = new URLSearchParams(window.location.search);
+    let _0x7ab286 = new URLSearchParams(window.spoofLocation.search);
     if (_0x7ab286.has('fillers')) {
       let _0x59d113 = _0x7ab286.get("fillers");
       let _0x605e9b = Sa['Fillers' + _0x59d113 + "Left"];
@@ -28918,7 +28918,7 @@ var Km = class extends W {
     if (typeof window > 'u') {
       return null;
     }
-    let _0x3885f3 = new URLSearchParams(window.location.search).get("compareJake");
+    let _0x3885f3 = new URLSearchParams(window.spoofLocation.search).get("compareJake");
     return _0x3885f3 === "overlay" ? "overlay" : _0x3885f3 === '1' || _0x3885f3 === "true" || _0x3885f3 === "side-by-side" ? "side-by-side" : null;
   }
   ["updateScene"](_0x56739a, _0x45cf44, _0x402fa0 = 0x0) {
@@ -38130,7 +38130,7 @@ function mv() {
   };
 }
 function hv(..._0x49281d) {
-  let _0x323088 = typeof window > 'u' ? false : new URLSearchParams(window.location.search).has("compareJake");
+  let _0x323088 = typeof window > 'u' ? false : new URLSearchParams(window.spoofLocation.search).has("compareJake");
   for (let _0x228fe7 of _0x49281d) {
     let _0x1d7543 = {
       'fbxIdle': "assets/characters-idle/" + _0x228fe7 + "-idle.fbx",
@@ -38219,7 +38219,7 @@ function hv(..._0x49281d) {
   }
 }
 function gv() {
-  return typeof window > 'u' ? false : new URLSearchParams(window.location.search).has("compareJake");
+  return typeof window > 'u' ? false : new URLSearchParams(window.spoofLocation.search).has("compareJake");
 }
 function _v(_0x3d335f) {
   return {
@@ -51401,7 +51401,7 @@ var $ = new class extends _0x56f229 {
       }
     });
     this.visibility = this.add(_0x35dacd);
-    let _0x5d3d28 = new URLSearchParams(window.location.search).has("stats");
+    let _0x5d3d28 = new URLSearchParams(window.spoofLocation.search).has("stats");
     if (_0x497eef.stats || _0x5d3d28) {
       this.add(_0x565f93);
     }
