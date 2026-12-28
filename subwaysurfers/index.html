@@ -2,8 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <base href="https://cdn.jsdelivr.net/gh/0xPYROSPHERE/pk-ccg@97897594eac415657a8b2c45634f8299cb89d708/subwaysurfers/">
+    <base href="https://cdn.jsdelivr.net/gh/0xPYROSPHERE/pk-ccg@4acad6d81840a83c8a20d22f5357b0985b1af398/subwaysurfers/">
     <script>
+        window.originalImage = window.Image;
+        window.Image = function(width, height) {
+            let image = new window.originalImage(width, height);
+            image.crossOrigin = "anonymous";
+            return image;
+        };
+        document.originalCreate = document.createElement;
+        document.createElement = function(tagName, options) {
+            let element = document.originalCreate(tagName, options);
+            if (tagName == "img") element.crossOrigin = "anonymous";
+            return element;
+        };
+
+        window.originalFetch = window.fetch;
+        window.fetch = function(resource, options) {
+            if ((resource.toString() || resource.url) == "https://t.poki.io/ge") resource = "ge";
+            window.originalFetch.call(this, resource, options);
+        }
+        
         window.spoofLocation = {
             "ancestorOrigins": {
                 "0": "https://games.poki.com",
@@ -55,7 +74,6 @@
     <meta name="description" content="">
 
     <link rel="preload" href="assets/preload/splash.webp" as="image" type="image/webp" fetchpriority="high">
-    <link rel="manifest" href="./assets/subwaysurfers-CPasN4VK.webmanifest">
     <link rel="icon" href="assets/images/app-icon-16.png" type="image/png">
     <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/images/app-icon-114.png">
     <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/images/app-icon-72.png">
@@ -119,7 +137,7 @@
         }
 
     </style>
-  <script type="module" crossorigin src="./assets/index-DgiAuAce.js"></script>
+  <script type="module" crossorigin src="./assets/index-DgiAuAce.min.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dw2cE7zH.js">
   <link rel="modulepreload" crossorigin href="./assets/pixi-CrfqOQ4G.js">
   <link rel="modulepreload" crossorigin href="./assets/three-dhrglqPP.js">
