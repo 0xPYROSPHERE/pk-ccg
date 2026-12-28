@@ -46820,7 +46820,8 @@ var Cx = class {
     console.log("[AppLoader] Load groups:", ..._0x569698);
     try {
       await this.app.resources.load(..._0x569698);
-    } catch {
+    } catch (e) {
+      console.log(e);
       this.app.tearDown("Sorry, game did not load properly. Try again.");
       throw Error("Game failed to load due to network problems.");
     }
