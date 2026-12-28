@@ -20168,7 +20168,7 @@ var Au = function () {
         Mc = Nc = window;
         Pc = Mc.document || {};
         Fc.gsap = Nd;
-        (Mc.gsapVersions || (Mc.gsapVersions = [])).push(Nd.version);
+        try {(Mc.gsapVersions || (Mc.gsapVersions = [])).push(Nd.version);} catch (e) {console.log(e);}
         Rc(Ic || Mc.GreenSockGlobals || !Mc.gsap && Mc || {});
         vu.forEach(yu);
       }
