@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <base href="https://cdn.jsdelivr.net/gh/0xPYROSPHERE/pk-ccg@4acad6d81840a83c8a20d22f5357b0985b1af398/subwaysurfers/">
+    <base href="https://cdn.jsdelivr.net/gh/0xPYROSPHERE/pk-ccg@dfaa30bf22af592b44c1f9f4f9f875ae9a54c667/subwaysurfers/">
     <script>
         window.originalImage = window.Image;
         window.Image = function(width, height) {
@@ -17,12 +17,10 @@
             return element;
         };
 
-        window.originalFetch = window.fetch;
-        window.fetch = function(resource, options) {
-            if ((resource.toString() || resource.url) == "https://t.poki.io/ge") resource = "ge";
-            window.originalFetch.call(this, resource, options);
+        navigator.sendBeacon = async function(url, data) {
+            return true;
         }
-        
+
         window.spoofLocation = {
             "ancestorOrigins": {
                 "0": "https://games.poki.com",
