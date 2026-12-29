@@ -836,6 +836,7 @@
                         (document.getElementById("progress-comment").innerHTML = "Preparing game..."),
                         (document.getElementById("progress-spinner").style.display = "flex"),
                         P && clearTimeout(P));
+                        window.postMessage({"type":"hoist_playgroundInit","data":{"adBlocked":false}}, "*");
             }
             (window.navigateNext = C),
                 (window.removeSlideshowEventListeners = () => {
